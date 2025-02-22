@@ -1,5 +1,5 @@
 # Welcome to the CLI-Engine Wiki.
-Here, you are gonna find tutorials to write a CLI-E game.
+Here, you AREN'T gonna find tutorials for creating a game.
 You can also find the API-Docs for every function that exists
 in the library.
 
